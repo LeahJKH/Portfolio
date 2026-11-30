@@ -3,146 +3,123 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Leah's space</title>
+    <title>Leah Yoimiya Johansen | Fullstack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Leah Yoimiya Johansen, fullstack developer from Bergen, Norway. Next.js, React, TypeScript, Node.js, C#/.NET and SQL Server."
+    />
+    <meta property="og:title" content="Leah Yoimiya Johansen | Fullstack Developer" />
+    <meta property="og:description" content="Fullstack developer from Bergen. Next.js, React, Node.js, C#/.NET, SQL Server. Open to full-time work, remote or Norway." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://leahjkh.github.io/Portifolio/images/me/Leah-19.webp" />
+    <meta name="theme-color" content="#0a0d16" />
+    <link rel="icon" href="images/me/image.webp" />
     <link rel="stylesheet" href="./css/style.css" />
-    <script src="./js/app.js" defer></script>
   </head>
   <body>
-    <header class="row">
-      <h1><a href="#moon-scape">Leah Yoimiya Johansen</a></h1>
-      <nav class="row" id="btn-spacing">
-        <button class="btn"><a href="#moon-scape">Home</a></button>
-        <button class="btn"><a href="#intro-sect">Intro</a></button>
-        <button class="btn"><a href="#skills-sect">Skills</a></button>
-        <button class="btn"><a href="#projects-sect">Projects</a></button>
-        <button class="btn"><a href="#tree-sect">Timeline</a></button>
+    <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div id="progress" aria-hidden="true"></div>
+
+    <header id="top-bar">
+      <a class="brand" href="#home">Leah Yoimiya Johansen</a>
+      <nav id="nav" aria-label="Main">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#skills" data-i18n="nav_skills">Skills</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#journey" data-i18n="nav_journey">Journey</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
       </nav>
+      <div class="bar-right">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="no" aria-pressed="false">NO</button>
+        </div>
+        <button id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </header>
 
-    <main>
-      <section id="moon-scape">
-        <div id="star-grid" class="row flex-center">
-          <div id="moon">
-            <img src="./images/me/Leah-19.webp" alt="Image of my face" />
+    <main id="main">
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div id="icon-field" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <div id="moon" class="reveal">
+            <img src="./images/me/Leah-19.webp" alt="Portrait of Leah Yoimiya Johansen" width="400" height="400" />
+          </div>
+          <p class="eyebrow reveal" data-i18n="hero_eyebrow">Fullstack developer · Bergen, Norway</p>
+          <h1 class="reveal">Leah Yoimiya <span class="shine">Johansen</span></h1>
+          <p class="tagline reveal" data-i18n="hero_tagline">I build web apps end to end, from the Next.js interface to the SQL Server database behind it.</p>
+          <p class="avail reveal"><span class="dot"></span><span data-i18n="hero_avail">Open to full-time work · remote or Norway</span></p>
+          <div class="cta reveal">
+            <a class="btn primary" id="cv-link" href="cv/Leah_Johansen_CV_EN.pdf" download data-i18n="cta_cv">Download CV</a>
+            <a class="btn" href="https://github.com/LeahJKH" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="#contact" data-i18n="cta_contact">Get in touch</a>
           </div>
         </div>
-
+        <div class="clouds" aria-hidden="true"></div>
+        <a class="scroll-hint" href="#about" aria-label="Scroll down"><span></span></a>
       </section>
 
-      <section id="intro-sect">
-        <h2 id="name-txt">Leah Yoimiya Johansen</h2>
-        <p id="title-txt"><i>Fullstack utvikler // veileder i jobloop</i></p>
-        <p id="intro-txt">Jeg elsker kode og tech. det å bygge noe som er både nyttig og utfordrende som virkelig motiverer meg. gjør det spennende. Jeg er generelt ganske nerdete, med hobbyer Det er nettopp kompleksiteten og problemløsningen i koding som som gaming, D&D og PC-bygging. Selv om jeg vokste opp på landet, er det det digitale som virkelig fascinerer meg.</p>
-      </section>
-
-      <section id="skill-sect" class="column">
-        <h3  id="title-coder">Hvem er jeg som en koder?</h3>
-        <p id="coder-txt">jeg er facinert av logikk og driver mest på med språk som omhandler logikk. jeg er ikke den beste designeren men jeg vet hvordan og bruke CSS på en forsvarlig måte. jeg er ekstremt glad i og få ting til og skje dynamisk</p>
-        <h4 class="sub-title-coder">språk jeg kan:</h4>
-        <ul class="row list-coder" >
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>TypeScript</li>
-          <li>C-Sharp</li>
-          <li>Python</li>
-          <li>kotlin</li>
-        </ul>
-        <h4 class="sub-title-coder">verktøy som jeg kan bruke:</h4>
-        <ul class="row list-coder">
-          <li>vscode</li>
-          <li>vs comunity</li>
-          <li>React</li>
-          <li>React native</li>
-          <li>Next.Js</li>
-          <li>Blazor</li>
-          <li>Git</li>
-          <li>github</li>
-          <li>Node.js</li>
-          <li>Docker</li>
-        </ul>
-      </section>
-
-      <section class="column flex-center" id="projects-sect">
-        <div class="row flex-center" id="proj">
-          <div id="leftArrow"><svg xmlns="http://www.w3.org/2000/svg"><path  class="svg-arr" d="M7.293 4.707 14.586 12l-7.293 7.293 1.414 1.414L17.414 12 8.707 3.293 7.293 4.707z"/></svg></div>
-          <div id="project-cont-showing"></div>
-          <div id="rightArrow"><svg xmlns="http://www.w3.org/2000/svg"  ><path  class="svg-arr" d="M7.293 4.707 14.586 12l-7.293 7.293 1.414 1.414L17.414 12 8.707 3.293 7.293 4.707z"/></svg></div>
-        </div>
-        <div id="radiobtns" class="row">
-
-        </div>
-      </section>
-
-
-      <section id="tree-sect">
-        <div>
-
-          <div class="timeline-container">
-            <ul class="timeline row">
-              <li class="timeline-item">
-                <div class="place">Nordev</div>
-                <div class="date">2024 oktober - Present</div>
-                <div class="about">Fullstack og mentor</div>
-              </li>
-              <li class="timeline-item">
-                <div class="place">jobloop</div>
-                <div class="date">2024 august - Present</div>
-                <div class="about">Lærling og veileder/mentor i kodehode</div>
-              </li>
-              <li class="timeline-item">
-                <div class="place">Kodehode</div>
-                <div class="date">2023 august - 2024 july</div>
-                <div class="about">
-                  Deltaker. i 2024 var jeg praktikant i jobloop hos kodehode
-                </div>
-              </li>
-              <li class="timeline-item">
-                <div class="place">Sund VGS avd.sund </div>
-                <div class="date">2020 - 2021</div>
-                <div class="about">Barn og ungdom</div>
-              </li>
-              <li class="timeline-item">
-                <div class="place">Sund VGS avd.sund </div>
-                <div class="date">2019 - 2020</div>
-                <div class="about">helse og oppvekst</div>
-              </li>
-              <li class="timeline-item">
-                <div class="place">Sund Ungdomskole</div>
-                <div class="date">2016 - 2019</div>
-                <div class="about">Grunnskole</div>
-              </li>
-              <li class="timeline-item">
-                <div class="place">Telavåg Barneskule</div>
-                <div class="date">2009 - 2016</div>
-                <div class="about">Grunnskole</div>
-              </li>
-            </ul>
+      <!-- ABOUT -->
+      <section id="about" class="block">
+        <h2 class="reveal"><span class="crescent"></span><span data-i18n="about_h">About me</span></h2>
+        <div class="about-grid">
+          <div class="reveal">
+            <p data-i18n="about_p1">I'm a fullstack developer from Bergen who passed the IT developer trade exam (fagprøve) in November 2026. I work most with Next.js, React and TypeScript, and I enjoy owning the whole chain: interface, API and database.</p>
+            <p data-i18n="about_p2">Right now I build frontend at a small startup, Nordev, and mentor aspiring developers at Jobloop, where I help people debug, learn and land their first developer job. I also sit on the board of Opplæringskontoret for IT-lærlinger as the apprentice representative.</p>
+            <p data-i18n="about_p3">Off screen you'll find me playing D&D, gaming or building PCs.</p>
           </div>
+          <ul class="stats reveal">
+            <li><strong>2+</strong><span data-i18n="stat1">years in professional development</span></li>
+            <li><strong>2026</strong><span data-i18n="stat2">IT developer trade exam passed</span></li>
+            <li><strong>NO · EN</strong><span data-i18n="stat3">fluent in both</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="block">
+        <h2 class="reveal"><span class="crescent"></span><span data-i18n="skills_h">Skills</span></h2>
+        <div id="skills-grid" class="skills-grid"></div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="block">
+        <h2 class="reveal"><span class="crescent"></span><span data-i18n="projects_h">Projects</span></h2>
+        <p class="lead reveal" data-i18n="projects_lead">My trade-exam project, APIs and front ends. Live demos and source where available.</p>
+        <div id="featured"></div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </section>
+
+      <!-- JOURNEY -->
+      <section id="journey" class="block">
+        <h2 class="reveal"><span class="crescent"></span><span data-i18n="journey_h">Journey</span></h2>
+        <ol id="timeline" class="timeline"></ol>
+        <h3 class="sub reveal" data-i18n="certs_h">Courses and certifications</h3>
+        <ul id="certs" class="certs"></ul>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="block contact">
+        <h2 class="reveal"><span class="crescent"></span><span data-i18n="contact_h">Let's talk</span></h2>
+        <p class="lead reveal" data-i18n="contact_p">I'm looking for a full-time fullstack, backend or frontend role, remote (international) or in Norway. The fastest way to reach me is email.</p>
+        <div class="contact-links reveal">
+          <a class="btn primary" href="mailto:jobbjohansen@gmail.com">jobbjohansen@gmail.com</a>
+          <a class="btn" href="tel:+4791527159">+47 915 27 159</a>
+          <a class="btn" href="https://www.linkedin.com/in/leah-yoimiya-johansen-b1379b2a0/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/LeahJKH" target="_blank" rel="noopener">GitHub</a>
         </div>
       </section>
     </main>
 
-    <footer class="row">
-      <div id="footer-content" class="row">
-        <p>© 2025 Leah — Portfolio</p>
-        <div id="footer-icons" class="row">
-          <a href="mailto:jobbjohansen@gmail.com">
-            <img src="./images/icons/email.svg" alt="Email" />
-          </a>
-          <a href="tel:+4791527159">
-            <img src="./images/icons/phone.svg" alt="Phone" />
-          </a>
-          <a href="https://github.com/LeahJKH" target="_blank">
-            <img src="./images/icons/github.svg" alt="GitHub" />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/leah-yoimiya-johansen-b1379b2a0/"
-            target="_blank">
-            <img src="./images/icons/linked_in.svg" alt="LinkedIn" />
-          </a>
-        </div>
-      </div>
+    <footer>
+      <p>© <span id="year">2026</span> Leah Yoimiya Johansen · <span data-i18n="footer">Built with HTML, CSS and JavaScript</span></p>
     </footer>
+
+    <script src="./js/data.js"></script>
+    <script src="./js/app.js"></script>
   </body>
 </html>
